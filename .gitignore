@@ -1,0 +1,29 @@
+# Python / uv environments & caches
+.venv/
+.uv-cache/
+.hf-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets & local environment overrides
+.env
+.env.local
+*.pem
+*.key
+*credentials*.json
+
+# Downloaded ONNX model weights (re-fetched via scripts/download_models.py)
+models/
+
+# Cached external documentation & temporary audio artifacts
+docs/official_cache/
+analysis/voices/
+analysis/reference_*
+analysis/ui_*.png
+
+# macOS / Editor artifacts
+.DS_Store
+.vscode/
+.idea/

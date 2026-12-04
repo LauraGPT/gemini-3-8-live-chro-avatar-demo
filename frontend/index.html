@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraHR · CHRO Policy Concierge — Gemini 3.8 Live Avatar</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231a73e8'/%3E%3Cpath d='M16 6L8 10v6c0 5 3.4 9.2 8 10.5 4.6-1.3 8-5.5 8-10.5v-6l-8-4z' fill='none' stroke='%23ffffff' stroke-width='2.2'/%3E%3Cpath d='M12.5 16l2.5 2.5 4.5-4.5' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Executive Navigation & Readiness Bar -->
+    <header class="top-bar">
+      <div class="brand-group">
+        <div class="brand-crest" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z" />
+            <path d="M9 12l2 2 4-4" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">AuraHR · CHRO Policy Concierge</h1>
+          <p class="brand-subtitle">Meera Nair · Real-Time Policy Advisory · Google Cloud Gemini 3.8 Live Avatar</p>
+        </div>
+      </div>
+
+      <div class="top-badges">
+        <span class="pill pill-mono" id="badge-cloud">
+          <span class="status-dot" id="dot-adc" aria-hidden="true"></span>
+          <span id="badge-cloud-text">gemini-3.8-live · asia-south1 · gcp-adc</span>
+        </span>
+        <span class="pill pill-green pill-mono" id="badge-pool" role="status" aria-live="polite">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg>
+          <span id="pool-text">Warming WS Pool...</span>
+        </span>
+        <span class="pill pill-blue pill-mono">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
+          Google Search Grounding Only
+        </span>
+        <button class="btn-outline" id="btn-open-mel" type="button" aria-label="Open Mel-Spectrogram voice analysis">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12h3l2-7 4 14 3-10 2 3h6" /></svg>
+          Mel-Spectrogram Match
+        </button>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Executive Studio Grid -->
+    <main class="studio-grid">
+      <!-- LEFT RAIL: Policy Topics, Voice Acoustic Match & Studio Config -->
+      <aside class="surface-panel" aria-label="Policy Topics and Acoustic Profile">
+        <div class="panel-header">
+          <h2 class="panel-title">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>
+            Policy Quick Inquiries
+          </h2>
+          <span class="pill pill-amber pill-mono">en-IN</span>
+        </div>
+        <div class="panel-body">
+          <div class="topic-grid" id="topic-grid">
+            <button class="topic-btn" type="button" data-prompt="What are the maternity and paternity leave entitlements under Indian law and company policy?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">Maternity &amp; Parental Leave</span>
+                <span class="topic-desc">26-week statutory benefit &amp; return support</span>
+              </span>
+            </button>
+            <button class="topic-btn" type="button" data-prompt="How does our hybrid work policy and remote work approval process work?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">Hybrid &amp; Remote Work</span>
+                <span class="topic-desc">In-office cadence &amp; work-from-anywhere</span>
+              </span>
+            </button>
+            <button class="topic-btn" type="button" data-prompt="Can you explain the latest 2026 EPFO provident fund and Payment of Gratuity eligibility rules in India?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23" /><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">EPF, Gratuity &amp; NPS</span>
+                <span class="topic-desc">Live Google Search statutory rules</span>
+              </span>
+            </button>
+            <button class="topic-btn" type="button" data-prompt="How does the POSH compliance and Internal Complaints Committee confidential reporting process work?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">POSH &amp; Workplace Ethics</span>
+                <span class="topic-desc">Confidential ICC redressal &amp; timelines</span>
+              </span>
+            </button>
+            <button class="topic-btn" type="button" data-prompt="What are the rules for annual appraisal cycles, mid-year promotions, and internal job transfers?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18" /><polyline points="17 6 23 6 23 12" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">Appraisals &amp; Mobility</span>
+                <span class="topic-desc">Promotion readiness &amp; internal transfers</span>
+              </span>
+            </button>
+            <button class="topic-btn" type="button" data-prompt="What learning stipends, executive certifications, and sabbatical leave options are available?">
+              <span class="topic-icon" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c3 3 9 3 12 0v-5" /></svg>
+              </span>
+              <span>
+                <span class="topic-name">L&amp;D Stipends &amp; Sabbaticals</span>
+                <span class="topic-desc">Upskilling budgets &amp; career break policy</span>
+              </span>
+            </button>
+          </div>
+
+          <!-- Mel-Spectrogram Matched Voice Profile -->
+          <div class="acoustic-card">
+            <div class="acoustic-header">
+              <div>
+                <div class="mini-stat-label">Mel-Spectrogram #1 Voice</div>
+                <div class="acoustic-voice" id="card-voice-name">Achernar (Soft)</div>
+              </div>
+              <span class="acoustic-score" id="card-voice-score">78.7 / 100</span>
+            </div>
+            <div class="acoustic-metrics">
+              <div class="mini-stat">
+                <span class="mini-stat-label">Median F0 Pitch</span>
+                <span class="mini-stat-val" id="card-voice-f0">256.2 Hz</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label">Centroid Tone</span>
+                <span class="mini-stat-val" id="card-voice-cent">2298 Hz</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label">MFCC Timbre</span>
+                <span class="mini-stat-val" id="card-voice-mfcc">0.854</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-stat-label">Ref Pitch Δ</span>
+                <span class="mini-stat-val" id="card-voice-df0">0.30 st</span>
+              </div>
+            </div>
+            <button class="btn-outline" id="btn-inspect-mel" type="button" style="width:100%;justify-content:center;">
+              Inspect 14-Voice Mel Spectrogram
+            </button>
+          </div>
+
+          <!-- Avatar & Voice Studio Selectors -->
+          <div class="control-select-group">
+            <label class="control-label" for="select-avatar">
+              <span>Live Avatar Persona</span>
+              <span class="pill-mono">24 FPS H.264</span>
+            </label>
+            <select class="select-input" id="select-avatar">
+              <option value="Kira">Kira — Photorealistic Warm Executive</option>
+              <option value="Ingrid">Ingrid — Photorealistic Formal Corporate</option>
+              <option value="Vera">Vera — Photorealistic Senior Leadership</option>
+              <option value="Carmen">Carmen — Stylized Executive Advisor</option>
+            </select>
+          </div>
+
+          <div class="control-select-group">
+            <label class="control-label" for="select-voice">
+              <span>Voice Config (en-IN)</span>
+              <span class="pill-mono">Mel-Ranked</span>
+            </label>
+            <select class="select-input" id="select-voice">
+              <option value="Achernar">#1 Achernar (Soft) — 78.7 Match</option>
+            </select>
+          </div>
+
+          <div class="control-select-group">
+            <label class="control-label" for="select-modality">
+              <span>Output Stream Modality</span>
+              <span class="pill-mono">Live API</span>
+            </label>
+            <select class="select-input" id="select-modality">
+              <option value="VIDEO">Live Avatar (24 FPS fMP4 + 24 kHz AAC)</option>
+              <option value="AUDIO">Native Audio Only (24 kHz PCM Jitter Buffer)</option>
+            </select>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CENTER STAGE: Locked-Geometry Live Avatar + Bottom Command Dock -->
+      <section class="center-stage" aria-label="Live Avatar Consultation Stage">
+        <div class="avatar-stage-wrap">
+          <div class="stage-top-hud">
+            <div class="live-state-pill" role="status" aria-live="polite">
+              <span class="status-dot amber" id="stage-dot" aria-hidden="true"></span>
+              <span id="stage-status-text">Standby · Pre-Warmed Session Ready</span>
+            </div>
+            <div class="sync-chip" id="sync-chip" title="Live A/V lip-sync and jitter buffer telemetry">
+              <span id="sync-chip-text">A/V Sync: Ready · 220ms Buf</span>
+            </div>
+          </div>
+
+          <div class="backchannel-toast" id="backchannel-toast" role="status" aria-live="polite">
+            Prosodia (AudioJev): Backchannel suppressed — no false barge-in
+          </div>
+
+          <div class="avatar-stage-middle">
+            <div class="avatar-portrait-frame" id="avatar-portrait-frame">
+              <img
+                id="avatar-poster"
+                class="avatar-poster"
+                src="/static/assets/avatars/Kira.jpg"
+                alt="Meera Nair, Executive CHRO Policy Concierge Avatar"
+              />
+              <video
+                id="avatar-video"
+                class="avatar-video"
+                playsinline
+                autoplay
+              ></video>
+            </div>
+          </div>
+
+          <div class="stage-bottom-hud">
+            <div class="caption-box" aria-live="polite">
+              <span class="caption-inner" id="live-caption">
+                Click “Start Consultation” to connect instantaneously over a pre-warmed asia-south1 Gemini 3.8 Live session.
+              </span>
+            </div>
+            <div class="stage-meta-row">
+              <div class="dead-air-pill" id="dead-air-pill">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                <span id="dead-air-label">Silence: 0.0s / 10.0s</span>
+                <span class="dead-air-bar"><span class="dead-air-fill" id="dead-air-fill"></span></span>
+              </div>
+              <button class="btn-outline" id="btn-resync-quick" type="button" style="min-height:30px;padding:0 11px;font-size:0.72rem;" title="Snap avatar playhead cleanly to live edge">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="23 4 23 10 17 10" /><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" /></svg>
+                Align Lip-Sync
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Executive Command Dock -->
+        <div class="command-dock">
+          <div class="dock-primary-row">
+            <div class="dock-actions">
+              <button class="btn-cta" id="btn-session" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3" /></svg>
+                <span id="btn-session-label">Start Consultation</span>
+              </button>
+
+              <button class="btn-icon-round" id="btn-mic" type="button" disabled aria-label="Toggle microphone mute" title="Mute / Unmute Microphone">
+                <svg id="icon-mic-on" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /><line x1="12" y1="19" x2="12" y2="23" /><line x1="8" y1="23" x2="16" y2="23" /></svg>
+                <svg id="icon-mic-off" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;" aria-hidden="true"><line x1="1" y1="1" x2="23" y2="23" /><path d="M9 9v3a3 3 0 0 0 5.12 2.12M15 9.34V4a3 3 0 0 0-5.94-.6" /><path d="M17 16.95A7 7 0 0 1 5 12v-2m14 0v2a7 7 0 0 1-.11 1.23" /><line x1="12" y1="19" x2="12" y2="23" /><line x1="8" y1="23" x2="16" y2="23" /></svg>
+              </button>
+            </div>
+
+            <div class="switch-row">
+              <!-- Toggle 1: Prosodia (AudioJev) <-> Gemini VAD -->
+              <div class="switch-card">
+                <div class="switch-text">
+                  <span class="switch-label" id="decision-mode-label">Prosodia (AudioJev)</span>
+                  <span class="switch-sub" id="decision-mode-sub">Backchannel Guard · 160ms</span>
+                </div>
+                <button
+                  class="toggle-btn mode-toggle"
+                  id="toggle-decision-mode"
+                  type="button"
+                  role="switch"
+                  aria-checked="false"
+                  aria-label="Switch between Prosodia AudioJev decision model and Gemini Native VAD"
+                  title="Off: Prosodia (AudioJev) | On: Gemini Native VAD (400ms prefix, 800ms silence, default start, high end)"
+                ></button>
+              </div>
+
+              <!-- Toggle 2: DeepFilterNet v3 Denoiser -->
+              <div class="switch-card">
+                <div class="switch-text">
+                  <span class="switch-label">DeepFilterNet v3</span>
+                  <span class="switch-sub" id="denoise-sub">48 kHz · Active</span>
+                </div>
+                <button
+                  class="toggle-btn"
+                  id="toggle-denoiser"
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle DeepFilterNet v3 neural audio denoiser"
+                ></button>
+              </div>
+
+              <!-- Toggle 3: Speaker-Safe AEC -->
+              <div class="switch-card">
+                <div class="switch-text">
+                  <span class="switch-label">Speaker AEC</span>
+                  <span class="switch-sub" id="aec-sub">HW + NLMS · Active</span>
+                </div>
+                <button
+                  class="toggle-btn"
+                  id="toggle-aec"
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle Hardware plus NLMS Acoustic Echo Cancellation for laptop speakers"
+                  title="Prevents laptop speaker audio from looping back into the microphone"
+                ></button>
+              </div>
+
+              <!-- Toggle 4: 10s Dead-Air Nudge -->
+              <div class="switch-card">
+                <div class="switch-text">
+                  <span class="switch-label">10s Silence Nudge</span>
+                  <span class="switch-sub">Auto Check-In</span>
+                </div>
+                <button
+                  class="toggle-btn"
+                  id="toggle-dead-air"
+                  type="button"
+                  role="switch"
+                  aria-checked="true"
+                  aria-label="Toggle 10 second dead-air silence nudge"
+                ></button>
+              </div>
+            </div>
+          </div>
+
+          <form class="text-input-row" id="text-form">
+            <label for="text-prompt" style="position:absolute;width:1px;height:1px;overflow:hidden;">Ask a CHRO policy question</label>
+            <input
+              id="text-prompt"
+              class="text-input"
+              type="text"
+              placeholder="Speak naturally to Meera, or type a policy question here..."
+              autocomplete="off"
+            />
+            <button class="btn-send" type="submit">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+              Ask Meera
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- RIGHT PANEL: Live Transcript + Audio / Lip-Sync Telemetry Studio -->
+      <aside class="surface-panel" aria-label="Live Transcript and Telemetry">
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn" id="tab-transcript" type="button" role="tab" aria-selected="true" aria-controls="pane-transcript">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+            Transcript &amp; Sources
+          </button>
+          <button class="tab-btn" id="tab-telemetry" type="button" role="tab" aria-selected="false" aria-controls="pane-telemetry">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg>
+            Telemetry &amp; Lip-Sync
+          </button>
+        </div>
+
+        <!-- Tab 1: Transcript & Google Search Grounding -->
+        <div class="tab-pane active" id="pane-transcript" role="tabpanel" aria-labelledby="tab-transcript">
+          <div class="transcript-list" id="transcript-list">
+            <div class="bubble system-event">
+              Ready · Gemini 3.8 Live (asia-south1) · Achernar en-IN · DeepFilterNet v3 · Prosodia AudioJev · Speaker AEC
+            </div>
+          </div>
+
+          <div class="grounding-card" id="grounding-card" style="display:none;">
+            <div class="grounding-title">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+              Google Search Grounded Sources
+            </div>
+            <div class="citation-links" id="citation-links"></div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Real-Time Audio, Jitter Buffer & Lip-Sync Telemetry -->
+        <div class="tab-pane" id="pane-telemetry" role="tabpanel" aria-labelledby="tab-telemetry">
+          <div class="telemetry-body">
+            <div class="sparkline-card">
+              <div class="sparkline-legend">
+                <span class="legend-item"><span class="swatch" style="background:#1a73e8;"></span>AudioJev Speech</span>
+                <span class="legend-item"><span class="swatch" style="background:#f9ab00;"></span>Jitter Buf (ms)</span>
+                <span class="legend-item"><span class="swatch" style="background:#1e8e3e;"></span>DF3 LSNR (dB)</span>
+              </div>
+              <canvas id="telemetry-canvas" width="350" height="86" style="width:100%;height:86px;display:block;"></canvas>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="metric-tile">
+                <div class="metric-label">WS Handshake</div>
+                <div class="metric-val" id="m-handshake">-- ms</div>
+                <div class="metric-sub" id="m-handshake-sub">Pre-warmed pool</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Turn TTFB / Avatar</div>
+                <div class="metric-val" id="m-ttfb">-- ms</div>
+                <div class="metric-sub">20 ms PCM chunks</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Jitter Buffer</div>
+                <div class="metric-val" id="m-jbuf">0 ms</div>
+                <div class="metric-sub" id="m-underruns">Underruns: 0</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Avatar FPS / Drops</div>
+                <div class="metric-val" id="m-fps">0.0 fps</div>
+                <div class="metric-sub" id="m-drops">Dropped: 0 / 0</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Mux A/V PTS Offset</div>
+                <div class="metric-val" id="m-mux-offset">-- ms</div>
+                <div class="metric-sub" id="m-frame-jitter">Sync Δ: 0.0 ms</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">DeepFilterNet v3</div>
+                <div class="metric-val" id="m-df3">-- ms</div>
+                <div class="metric-sub" id="m-lsnr">LSNR: -- dB</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Prosodia AudioJev</div>
+                <div class="metric-val" id="m-jev">-- ms</div>
+                <div class="metric-sub" id="m-jev-p">p(speech): 0.00</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-label">Backchannels Blocked</div>
+                <div class="metric-val" id="m-bc">0</div>
+                <div class="metric-sub" id="m-barge">True barge-ins: 0</div>
+              </div>
+              <div class="metric-tile" style="grid-column: span 2;">
+                <div class="metric-label">Acoustic Echo Cancellation (HW AEC + Dual-Input NLMS)</div>
+                <div class="metric-val" id="m-aec">Standby · 0.0 dB ERLE</div>
+                <div class="metric-sub" id="m-aec-sub">96 ms adaptive tail · Speaker-safe residual echo suppressor ON</div>
+              </div>
+            </div>
+
+            <!-- Interactive Lip-Sync & Jitter Buffer Diagnostics Controls -->
+            <div class="tuning-card">
+              <div class="panel-title" style="font-size:0.73rem;">Lip-Sync &amp; Jitter Buffer Calibration</div>
+              <div class="slider-row">
+                <label class="control-label" for="slider-preroll">
+                  <span>Client Jitter Buffer Pre-Roll</span>
+                  <span class="pill-mono" id="val-preroll">220 ms</span>
+                </label>
+                <input type="range" id="slider-preroll" min="100" max="340" step="20" value="220" />
+              </div>
+              <div class="slider-row">
+                <label class="control-label" for="slider-sync-offset">
+                  <span>Hardware A/V Lip-Sync Offset</span>
+                  <span class="pill-mono" id="val-sync-offset">0 ms</span>
+                </label>
+                <input type="range" id="slider-sync-offset" min="-150" max="150" step="10" value="0" />
+              </div>
+              <div style="display:flex;gap:8px;">
+                <button class="btn-outline" id="btn-resync-panel" type="button" style="flex:1;justify-content:center;font-size:0.74rem;">
+                  Resync Live Edge
+                </button>
+                <button class="btn-outline" id="btn-test-nudge" type="button" style="flex:1;justify-content:center;font-size:0.74rem;">
+                  Test 10s Nudge
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div class="control-label" style="margin-bottom:5px;">
+                <span>Pipeline Event Audit Log</span>
+                <span class="pill-mono" id="m-tokens">Tokens: 0</span>
+              </div>
+              <div class="event-log" id="event-log">
+                <div class="event-line"><span class="ts">[init]</span> <span class="tag">SYSTEM</span> Awaiting session start</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Mel-Spectrogram Analysis Modal -->
+  <div class="modal-backdrop" id="mel-modal" role="dialog" aria-modal="true" aria-labelledby="mel-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="mel-modal-title">en-IN Female Voice Selection — Mel-Spectrogram &amp; Prosodic Analysis</h2>
+          <p class="brand-subtitle">Reference: IIT Madras IndicTTS Indian English Female (F0 = 260.7 Hz, Centroid = 2303 Hz) vs. all 14 Gemini 3.8 Live Female Voices</p>
+        </div>
+        <button class="btn-outline" id="btn-close-mel" type="button" aria-label="Close modal">Close</button>
+      </div>
+      <img class="modal-chart" src="/api/voice-analysis/chart.png" alt="128-band Log-Mel Spectrogram comparison between Indian English female reference and Gemini 3.8 Live voices" />
+      <table class="voice-table" id="mel-voice-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Voice Name</th>
+            <th>Trait</th>
+            <th>Match Score</th>
+            <th>Mel RMSE (dB)</th>
+            <th>MFCC Cos</th>
+            <th>Median F0</th>
+            <th>ΔF0 (st)</th>
+            <th>Centroid</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

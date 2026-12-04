@@ -1,0 +1,27 @@
+[project]
+name = "chro-gemini-38-live-avatar"
+version = "1.0.0"
+description = "Enterprise CHRO Policy Concierge powered by Gemini 3.8 Live Avatar, DeepFilterNet v3, and Prosodia (AudioJev)"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "google-genai>=3.7.0",
+    "google-auth>=2.35.0",
+    "fastapi>=0.165.0",
+    "uvicorn[standard]>=0.55.0",
+    "websockets>=14.0",
+    "onnxruntime>=1.32.0",
+    "huggingface-hub>=1.33.0",
+    "tokenizers>=0.22.2",
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "soundfile>=0.13.0",
+    "librosa>=0.11.0",
+    "matplotlib>=3.9.0",
+    "pyyaml>=6.0",
+    "python-multipart>=0.0.20",
+    "deepfilterlib==0.5.6",
+    "qwen-audio-jev @ git+https://github.com/QwenAudio/Qwen-Audio-Jev@03654a1bb556e9489680ab36d4c3d1d0c721d79c",
+]
+
+[tool.uv]
+package = false
