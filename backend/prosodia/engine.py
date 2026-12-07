@@ -197,6 +197,7 @@ class ProsodiaTurnManager:
                         self.speech_steps = 1
                         self.silence_steps = 0
                         self.probe_pcm = list(self.preroll_pcm)
+                        self.preroll_pcm.clear()
                         self.utterance_f32.clear()
                         self.utterance_f32.append(step_audio)
                         events.append(
